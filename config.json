@@ -1,0 +1,56 @@
+{
+  "_comment": "vuln-report-automator configuration. Copy this file and populate with your API credentials.",
+
+  "tenable": {
+    "access_key": "YOUR_TENABLE_ACCESS_KEY",
+    "secret_key": "YOUR_TENABLE_SECRET_KEY",
+    "base_url": "https://cloud.tenable.com"
+  },
+
+  "qualys": {
+    "username": "YOUR_QUALYS_USERNAME",
+    "password": "YOUR_QUALYS_PASSWORD",
+    "base_url": "https://qualysapi.qg2.apps.qualys.com"
+  },
+
+  "rapid7": {
+    "api_key": "YOUR_RAPID7_API_KEY",
+    "base_url": "https://us.api.insight.rapid7.com"
+  },
+
+  "servicenow": {
+    "enabled": false,
+    "instance": "your-instance.service-now.com",
+    "username": "YOUR_SNOW_USERNAME",
+    "password": "YOUR_SNOW_PASSWORD",
+    "assignment_group": "IT Security - Vulnerability Management",
+    "auto_ticket_severities": ["critical"]
+  },
+
+  "sla_policy": {
+    "critical": 7,
+    "high": 30,
+    "medium": 90,
+    "low": 180
+  },
+
+  "asset_criticality": {
+    "production": 2.0,
+    "dmz": 1.8,
+    "infrastructure": 1.5,
+    "corporate": 1.2,
+    "development": 0.8,
+    "unknown": 1.5
+  },
+
+  "known_assets": [
+    "10.10.5.22",
+    "10.10.2.15",
+    "10.20.1.88",
+    "10.10.3.44",
+    "10.30.0.5",
+    "192.168.50.14",
+    "10.10.1.5",
+    "10.10.5.30"
+  ]
+}
